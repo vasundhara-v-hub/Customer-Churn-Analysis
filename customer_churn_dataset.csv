@@ -1,0 +1,1001 @@
+CustomerID,Age,Gender,SubscriptionType,MonthlyCharges,TenureMonths,LoginFrequency,UsageHours,SupportCalls,PaymentMethod,Churn
+CUST0001,56,Male,Standard,860,17,11,20,5,UPI,No
+CUST0002,46,Female,Standard,281,2,5,39,1,UPI,No
+CUST0003,32,Female,Basic,1145,6,18,60,6,UPI,Yes
+CUST0004,60,Female,Premium,1097,58,27,66,1,Net Banking,No
+CUST0005,25,Male,Standard,1497,5,6,65,9,Credit Card,Yes
+CUST0006,38,Male,Standard,482,28,24,51,7,Credit Card,No
+CUST0007,56,Male,Basic,1178,41,2,36,7,Net Banking,Yes
+CUST0008,36,Male,Premium,371,5,15,24,0,Net Banking,No
+CUST0009,40,Male,Standard,1285,18,17,27,7,Debit Card,No
+CUST0010,28,Male,Basic,1295,26,15,2,1,UPI,No
+CUST0011,28,Male,Basic,961,20,22,31,5,UPI,No
+CUST0012,41,Male,Standard,831,41,6,57,0,Net Banking,No
+CUST0013,53,Female,Standard,985,49,3,78,4,Net Banking,No
+CUST0014,57,Female,Basic,1141,27,26,66,10,Credit Card,No
+CUST0015,41,Male,Premium,1210,49,24,29,6,Net Banking,No
+CUST0016,20,Male,Basic,596,12,29,15,9,Credit Card,No
+CUST0017,39,Female,Standard,1342,7,7,12,0,Net Banking,Yes
+CUST0018,19,Male,Premium,1132,59,12,28,1,Debit Card,No
+CUST0019,41,Male,Standard,874,3,12,84,6,Debit Card,No
+CUST0020,61,Male,Standard,1134,10,16,24,5,Credit Card,No
+CUST0021,47,Female,Basic,663,34,16,21,2,UPI,No
+CUST0022,55,Female,Basic,484,25,4,10,9,Debit Card,No
+CUST0023,19,Female,Premium,463,35,5,78,1,Credit Card,No
+CUST0024,38,Female,Standard,518,16,18,18,9,Net Banking,Yes
+CUST0025,50,Female,Premium,871,2,12,88,3,Net Banking,No
+CUST0026,29,Male,Basic,1018,60,24,14,2,Credit Card,No
+CUST0027,39,Female,Basic,287,24,27,34,6,UPI,No
+CUST0028,61,Male,Basic,1425,10,25,58,7,Credit Card,No
+CUST0029,42,Male,Standard,1019,38,13,76,1,Credit Card,No
+CUST0030,44,Female,Basic,1199,22,30,22,9,Debit Card,No
+CUST0031,59,Female,Premium,532,26,21,70,6,Credit Card,No
+CUST0032,45,Male,Standard,420,43,3,36,7,Credit Card,No
+CUST0033,33,Male,Premium,239,55,27,45,5,Net Banking,No
+CUST0034,32,Male,Basic,266,39,6,36,5,Debit Card,No
+CUST0035,64,Female,Premium,1186,27,7,22,9,Net Banking,No
+CUST0036,61,Female,Premium,712,29,24,78,0,Net Banking,No
+CUST0037,20,Female,Premium,1349,47,12,80,3,UPI,No
+CUST0038,54,Female,Premium,1477,38,26,61,0,UPI,No
+CUST0039,24,Female,Premium,893,20,5,100,3,Debit Card,No
+CUST0040,38,Male,Standard,1238,27,30,56,1,Debit Card,No
+CUST0041,26,Female,Basic,675,41,5,89,10,UPI,No
+CUST0042,56,Male,Basic,1284,54,23,96,4,UPI,No
+CUST0043,35,Male,Premium,1079,20,27,33,9,UPI,No
+CUST0044,21,Male,Standard,630,44,20,45,8,UPI,No
+CUST0045,42,Female,Premium,466,19,29,36,10,UPI,No
+CUST0046,31,Female,Standard,1257,20,2,20,9,Net Banking,No
+CUST0047,26,Female,Basic,977,35,27,18,2,Debit Card,Yes
+CUST0048,43,Male,Basic,692,47,2,38,7,Net Banking,No
+CUST0049,19,Male,Standard,859,2,12,67,2,Net Banking,No
+CUST0050,37,Male,Standard,1498,30,21,23,5,Credit Card,No
+CUST0051,45,Male,Basic,1211,53,1,96,3,Net Banking,No
+CUST0052,64,Male,Standard,1423,34,15,16,7,UPI,No
+CUST0053,24,Male,Basic,1257,22,21,59,10,UPI,No
+CUST0054,61,Female,Standard,1175,3,28,69,5,Credit Card,Yes
+CUST0055,25,Female,Basic,680,6,5,68,7,Credit Card,No
+CUST0056,64,Female,Premium,926,15,7,21,0,Credit Card,No
+CUST0057,52,Female,Basic,678,27,22,78,5,Credit Card,No
+CUST0058,31,Male,Standard,1287,10,7,95,0,Credit Card,No
+CUST0059,34,Male,Basic,1230,9,29,78,0,Net Banking,No
+CUST0060,53,Female,Basic,541,33,24,70,7,Credit Card,No
+CUST0061,57,Male,Basic,530,32,5,12,6,Net Banking,No
+CUST0062,21,Female,Standard,636,48,13,16,2,Debit Card,No
+CUST0063,19,Female,Standard,372,6,2,81,5,Credit Card,Yes
+CUST0064,23,Female,Basic,757,41,9,87,8,Credit Card,Yes
+CUST0065,59,Male,Standard,725,59,2,14,6,Net Banking,No
+CUST0066,21,Female,Premium,857,36,26,61,2,Debit Card,No
+CUST0067,46,Female,Premium,224,59,11,71,5,Net Banking,No
+CUST0068,35,Female,Basic,1018,60,16,46,10,Net Banking,No
+CUST0069,43,Male,Standard,803,2,26,32,3,Credit Card,No
+CUST0070,61,Male,Basic,604,29,30,15,2,UPI,No
+CUST0071,51,Female,Basic,430,4,28,44,8,UPI,No
+CUST0072,27,Male,Premium,731,1,30,17,9,Net Banking,No
+CUST0073,53,Male,Basic,703,19,4,41,1,Credit Card,No
+CUST0074,31,Male,Standard,377,26,29,54,0,Debit Card,No
+CUST0075,48,Male,Standard,330,25,19,44,1,UPI,No
+CUST0076,32,Male,Standard,546,10,24,98,6,Debit Card,No
+CUST0077,25,Male,Standard,738,53,30,5,9,UPI,No
+CUST0078,31,Male,Basic,970,15,8,27,0,Credit Card,No
+CUST0079,40,Male,Basic,274,59,30,87,5,Net Banking,No
+CUST0080,57,Male,Standard,777,22,29,78,6,Debit Card,No
+CUST0081,38,Male,Basic,1052,51,20,79,8,Debit Card,No
+CUST0082,33,Female,Basic,392,48,25,43,7,Net Banking,No
+CUST0083,62,Female,Basic,1384,21,19,97,5,Debit Card,No
+CUST0084,35,Male,Basic,545,59,6,31,2,UPI,No
+CUST0085,64,Female,Basic,1149,56,30,99,7,Net Banking,No
+CUST0086,41,Female,Basic,1309,22,21,17,6,UPI,No
+CUST0087,43,Male,Standard,1484,36,3,92,2,UPI,No
+CUST0088,42,Male,Standard,412,34,12,83,8,Credit Card,No
+CUST0089,62,Male,Premium,771,30,12,54,1,UPI,No
+CUST0090,58,Female,Basic,978,25,30,62,2,Credit Card,No
+CUST0091,46,Female,Basic,460,45,9,87,1,Debit Card,No
+CUST0092,32,Male,Basic,928,28,17,32,0,Debit Card,No
+CUST0093,62,Male,Standard,481,1,16,40,3,Credit Card,Yes
+CUST0094,18,Male,Standard,560,49,19,13,4,UPI,No
+CUST0095,42,Female,Basic,639,45,19,84,5,Net Banking,No
+CUST0096,24,Female,Premium,291,4,12,35,4,Net Banking,No
+CUST0097,26,Female,Basic,951,7,16,5,0,Credit Card,No
+CUST0098,41,Female,Standard,1065,49,21,73,2,Debit Card,No
+CUST0099,18,Male,Standard,340,9,3,29,0,Debit Card,No
+CUST0100,61,Male,Premium,947,36,0,70,10,Net Banking,Yes
+CUST0101,25,Male,Standard,851,19,0,25,4,Credit Card,Yes
+CUST0102,41,Male,Premium,899,1,14,95,4,Net Banking,No
+CUST0103,28,Female,Basic,1196,10,12,22,10,UPI,No
+CUST0104,34,Female,Premium,247,36,16,66,5,UPI,No
+CUST0105,25,Male,Basic,1079,9,23,45,7,Credit Card,No
+CUST0106,52,Male,Premium,1412,45,25,69,9,Credit Card,No
+CUST0107,52,Female,Standard,1358,46,7,91,0,UPI,No
+CUST0108,50,Male,Premium,753,42,17,89,3,Debit Card,No
+CUST0109,22,Female,Standard,602,32,26,72,9,Credit Card,No
+CUST0110,59,Male,Standard,1090,32,12,1,10,UPI,No
+CUST0111,56,Male,Standard,1063,6,22,84,0,UPI,No
+CUST0112,58,Male,Standard,800,48,13,44,8,Debit Card,Yes
+CUST0113,45,Male,Basic,539,38,7,87,10,Debit Card,No
+CUST0114,24,Male,Basic,902,17,7,96,6,Debit Card,No
+CUST0115,26,Male,Basic,516,10,26,75,6,Debit Card,No
+CUST0116,25,Male,Basic,816,50,25,39,4,Net Banking,No
+CUST0117,29,Female,Premium,580,27,14,54,6,Debit Card,No
+CUST0118,51,Female,Basic,431,54,26,88,1,Net Banking,No
+CUST0119,50,Female,Premium,1015,50,12,75,3,Credit Card,No
+CUST0120,40,Female,Basic,751,35,6,29,6,UPI,No
+CUST0121,41,Female,Basic,1054,52,4,54,2,Net Banking,No
+CUST0122,54,Male,Premium,1017,59,16,90,1,Credit Card,No
+CUST0123,52,Male,Standard,381,21,27,16,9,Credit Card,Yes
+CUST0124,61,Female,Standard,1263,25,24,99,1,Net Banking,No
+CUST0125,57,Male,Standard,595,28,28,20,0,Credit Card,No
+CUST0126,39,Female,Standard,977,47,15,46,4,Credit Card,No
+CUST0127,44,Female,Basic,1105,15,22,67,5,Net Banking,No
+CUST0128,52,Male,Premium,325,4,1,65,5,Credit Card,Yes
+CUST0129,18,Male,Premium,199,29,21,58,8,Debit Card,No
+CUST0130,52,Male,Standard,1390,59,17,53,3,Debit Card,No
+CUST0131,54,Female,Basic,217,9,30,1,0,UPI,No
+CUST0132,64,Male,Standard,782,27,16,81,5,Credit Card,No
+CUST0133,31,Female,Basic,654,26,29,66,4,UPI,No
+CUST0134,20,Female,Basic,1155,19,6,29,9,Debit Card,No
+CUST0135,18,Female,Basic,1331,56,12,84,5,Debit Card,No
+CUST0136,22,Male,Standard,1490,28,17,70,2,Debit Card,No
+CUST0137,43,Male,Premium,643,17,28,8,1,Credit Card,No
+CUST0138,31,Female,Standard,1462,43,13,29,5,Credit Card,No
+CUST0139,56,Male,Standard,800,57,29,51,0,Debit Card,No
+CUST0140,44,Male,Standard,301,41,17,33,6,UPI,No
+CUST0141,26,Male,Basic,1186,42,12,3,6,UPI,No
+CUST0142,32,Female,Basic,1472,50,10,60,9,Net Banking,No
+CUST0143,32,Female,Premium,718,20,20,35,6,Debit Card,No
+CUST0144,43,Male,Basic,1375,45,29,69,10,UPI,No
+CUST0145,59,Female,Premium,1057,40,20,91,9,Debit Card,No
+CUST0146,30,Male,Standard,372,39,15,76,0,UPI,No
+CUST0147,49,Male,Standard,1203,49,22,84,3,Net Banking,No
+CUST0148,56,Male,Standard,629,53,16,20,6,Net Banking,No
+CUST0149,49,Male,Standard,925,23,7,73,10,Debit Card,No
+CUST0150,21,Female,Premium,1048,47,18,39,8,UPI,No
+CUST0151,47,Female,Premium,1188,32,19,4,4,Credit Card,No
+CUST0152,54,Female,Standard,837,52,14,19,1,Net Banking,Yes
+CUST0153,40,Male,Basic,618,47,8,91,6,Debit Card,No
+CUST0154,56,Male,Standard,792,33,19,45,9,Debit Card,Yes
+CUST0155,62,Male,Premium,683,57,9,43,0,UPI,No
+CUST0156,32,Female,Basic,610,46,11,13,6,Debit Card,No
+CUST0157,60,Male,Standard,1134,5,30,13,5,Net Banking,No
+CUST0158,46,Female,Standard,1306,43,20,60,6,Debit Card,No
+CUST0159,53,Female,Standard,1335,48,22,57,9,Debit Card,Yes
+CUST0160,30,Female,Basic,530,34,19,86,2,Credit Card,No
+CUST0161,49,Female,Standard,853,40,29,92,2,Credit Card,No
+CUST0162,24,Female,Premium,239,11,0,52,6,Net Banking,No
+CUST0163,39,Female,Basic,1157,50,24,53,1,UPI,No
+CUST0164,45,Male,Basic,303,3,19,86,0,Credit Card,No
+CUST0165,19,Male,Premium,400,58,8,43,8,UPI,Yes
+CUST0166,59,Female,Basic,648,33,21,83,8,Net Banking,No
+CUST0167,62,Female,Premium,1488,11,14,72,6,Credit Card,No
+CUST0168,23,Male,Standard,1108,16,0,72,6,UPI,No
+CUST0169,45,Female,Basic,408,18,11,42,2,Credit Card,No
+CUST0170,45,Female,Premium,761,30,2,90,9,Net Banking,No
+CUST0171,61,Male,Standard,1340,48,10,26,1,Net Banking,No
+CUST0172,61,Female,Standard,911,55,1,23,10,Credit Card,No
+CUST0173,37,Female,Basic,969,10,15,43,6,UPI,No
+CUST0174,47,Female,Standard,1306,18,8,77,8,Debit Card,No
+CUST0175,28,Male,Basic,652,38,14,28,0,Debit Card,No
+CUST0176,45,Male,Basic,865,19,11,9,3,Credit Card,No
+CUST0177,42,Male,Premium,827,36,0,20,5,UPI,No
+CUST0178,56,Female,Basic,585,59,12,56,6,Debit Card,No
+CUST0179,50,Female,Standard,494,13,13,83,9,Net Banking,Yes
+CUST0180,18,Male,Basic,456,56,24,39,6,UPI,No
+CUST0181,44,Female,Premium,1303,46,24,51,9,Debit Card,No
+CUST0182,30,Female,Basic,466,3,7,12,1,UPI,No
+CUST0183,58,Female,Premium,617,10,7,79,3,Credit Card,No
+CUST0184,20,Female,Standard,433,38,26,95,4,UPI,No
+CUST0185,56,Female,Basic,1184,1,29,55,0,Debit Card,No
+CUST0186,23,Male,Basic,1435,55,11,78,0,Credit Card,No
+CUST0187,25,Female,Basic,772,56,0,11,9,UPI,No
+CUST0188,44,Male,Standard,247,27,10,26,2,Net Banking,No
+CUST0189,26,Female,Basic,1349,46,7,42,9,Debit Card,No
+CUST0190,54,Male,Premium,421,8,9,27,2,Credit Card,No
+CUST0191,50,Female,Standard,1119,51,29,11,7,UPI,No
+CUST0192,59,Male,Basic,475,46,18,38,8,Net Banking,No
+CUST0193,61,Female,Standard,1329,42,10,98,10,Debit Card,No
+CUST0194,41,Male,Standard,618,17,6,43,0,Net Banking,No
+CUST0195,32,Female,Basic,809,9,10,19,10,UPI,No
+CUST0196,49,Male,Basic,573,6,30,64,1,UPI,No
+CUST0197,49,Female,Basic,271,43,16,6,9,Credit Card,No
+CUST0198,41,Male,Standard,1252,25,0,46,1,Net Banking,No
+CUST0199,58,Male,Standard,1410,39,25,42,3,Credit Card,No
+CUST0200,29,Female,Standard,393,49,28,92,1,Debit Card,No
+CUST0201,56,Female,Premium,1378,60,20,65,6,Credit Card,No
+CUST0202,19,Male,Premium,1394,28,20,99,8,Debit Card,No
+CUST0203,20,Female,Standard,1045,33,7,72,6,UPI,No
+CUST0204,54,Male,Premium,1263,54,22,59,5,UPI,No
+CUST0205,34,Male,Basic,1285,37,23,52,9,Net Banking,No
+CUST0206,19,Male,Basic,221,9,5,47,0,Debit Card,No
+CUST0207,19,Female,Basic,558,18,21,7,10,UPI,No
+CUST0208,45,Male,Basic,1297,56,17,11,9,Net Banking,No
+CUST0209,40,Male,Standard,758,59,5,61,8,Net Banking,Yes
+CUST0210,54,Female,Premium,870,21,4,68,4,Credit Card,No
+CUST0211,49,Female,Basic,1340,2,12,25,10,Net Banking,No
+CUST0212,50,Female,Basic,877,58,18,12,4,UPI,No
+CUST0213,18,Female,Standard,638,43,21,26,5,Credit Card,No
+CUST0214,36,Male,Premium,1131,59,7,12,8,Debit Card,No
+CUST0215,19,Male,Basic,205,60,8,43,7,Debit Card,No
+CUST0216,61,Male,Standard,1418,38,16,51,7,UPI,No
+CUST0217,43,Male,Basic,619,58,2,37,7,UPI,No
+CUST0218,49,Female,Basic,1031,40,18,46,0,Credit Card,No
+CUST0219,23,Male,Premium,1415,36,10,53,0,Credit Card,No
+CUST0220,49,Male,Premium,757,50,23,88,7,UPI,No
+CUST0221,21,Female,Basic,1370,60,16,80,4,UPI,No
+CUST0222,28,Male,Premium,1424,43,20,13,8,Debit Card,No
+CUST0223,34,Male,Standard,1112,37,18,89,1,Debit Card,No
+CUST0224,55,Male,Premium,1205,15,1,54,8,Debit Card,No
+CUST0225,41,Male,Standard,324,28,30,57,7,UPI,Yes
+CUST0226,22,Male,Standard,593,18,7,4,8,Net Banking,No
+CUST0227,51,Male,Standard,1015,34,18,75,3,UPI,No
+CUST0228,23,Female,Standard,1079,22,6,96,0,UPI,No
+CUST0229,39,Female,Basic,774,11,27,49,0,Debit Card,No
+CUST0230,28,Male,Basic,523,58,26,7,4,UPI,No
+CUST0231,33,Male,Basic,1128,57,16,11,1,Credit Card,No
+CUST0232,50,Female,Standard,1426,13,5,92,7,UPI,No
+CUST0233,26,Male,Basic,1031,4,18,54,9,UPI,No
+CUST0234,23,Male,Standard,1253,22,23,87,10,UPI,No
+CUST0235,33,Male,Premium,1035,7,5,45,4,UPI,Yes
+CUST0236,46,Female,Basic,1124,43,27,23,4,Net Banking,No
+CUST0237,20,Male,Standard,641,54,1,28,1,UPI,No
+CUST0238,37,Female,Standard,273,24,5,57,6,Credit Card,No
+CUST0239,53,Male,Premium,755,4,22,26,7,Credit Card,No
+CUST0240,36,Female,Basic,1377,28,4,25,9,UPI,No
+CUST0241,43,Female,Standard,561,15,18,54,0,Debit Card,No
+CUST0242,20,Male,Premium,646,1,19,29,1,Net Banking,No
+CUST0243,36,Female,Premium,1456,55,3,83,9,UPI,No
+CUST0244,37,Male,Standard,460,3,21,97,3,UPI,No
+CUST0245,49,Female,Standard,323,14,25,36,4,UPI,No
+CUST0246,24,Male,Standard,1109,38,16,14,1,Debit Card,No
+CUST0247,58,Male,Premium,443,50,10,78,0,Debit Card,No
+CUST0248,50,Female,Standard,740,57,3,35,8,Debit Card,No
+CUST0249,57,Male,Basic,683,1,25,30,0,Net Banking,No
+CUST0250,56,Male,Premium,320,38,12,92,3,Credit Card,No
+CUST0251,35,Female,Standard,323,38,19,17,1,Net Banking,No
+CUST0252,57,Male,Standard,368,21,25,67,10,Debit Card,No
+CUST0253,18,Male,Basic,322,48,16,80,3,Credit Card,No
+CUST0254,28,Female,Standard,1257,29,8,30,7,Credit Card,No
+CUST0255,45,Female,Basic,1309,5,3,93,7,Debit Card,No
+CUST0256,42,Male,Standard,844,49,22,45,10,Debit Card,No
+CUST0257,40,Male,Basic,984,10,27,79,8,Net Banking,No
+CUST0258,48,Female,Standard,399,28,13,89,10,Debit Card,No
+CUST0259,47,Female,Premium,567,21,18,51,4,Credit Card,No
+CUST0260,59,Male,Basic,995,50,25,47,6,UPI,No
+CUST0261,52,Female,Premium,275,7,27,53,2,Debit Card,No
+CUST0262,24,Male,Standard,257,3,2,64,9,Debit Card,Yes
+CUST0263,33,Male,Premium,629,45,13,38,3,Net Banking,No
+CUST0264,43,Male,Premium,836,47,7,64,9,Net Banking,No
+CUST0265,19,Male,Standard,307,20,23,87,8,Debit Card,No
+CUST0266,18,Male,Standard,1206,19,26,89,9,Credit Card,No
+CUST0267,29,Female,Premium,266,35,27,7,9,Credit Card,No
+CUST0268,22,Female,Standard,1291,4,0,22,0,UPI,No
+CUST0269,54,Female,Basic,1387,5,9,81,1,Debit Card,Yes
+CUST0270,49,Female,Standard,503,1,17,82,4,Net Banking,No
+CUST0271,26,Male,Premium,872,4,15,41,2,Credit Card,No
+CUST0272,58,Male,Premium,563,12,7,74,1,UPI,No
+CUST0273,52,Male,Premium,1019,60,0,10,0,Debit Card,No
+CUST0274,36,Male,Standard,541,27,30,57,9,Credit Card,No
+CUST0275,33,Female,Premium,1145,56,11,7,2,Debit Card,No
+CUST0276,20,Male,Basic,1097,42,7,50,0,Debit Card,No
+CUST0277,37,Male,Standard,1331,23,23,91,0,Credit Card,No
+CUST0278,41,Female,Basic,960,25,15,52,0,Credit Card,No
+CUST0279,50,Female,Basic,539,21,17,33,7,Credit Card,No
+CUST0280,41,Female,Basic,1140,58,3,1,2,Debit Card,No
+CUST0281,28,Female,Basic,581,52,5,53,10,Debit Card,Yes
+CUST0282,25,Male,Standard,1202,24,11,60,0,UPI,No
+CUST0283,53,Male,Basic,498,25,26,34,6,Net Banking,No
+CUST0284,55,Female,Standard,337,45,8,4,9,Debit Card,No
+CUST0285,57,Male,Basic,557,55,14,17,2,Net Banking,No
+CUST0286,37,Male,Basic,1034,46,15,4,7,Credit Card,No
+CUST0287,52,Male,Basic,681,32,23,43,3,Debit Card,No
+CUST0288,42,Female,Basic,1107,55,11,90,3,UPI,No
+CUST0289,52,Male,Standard,1333,32,30,4,4,UPI,No
+CUST0290,42,Female,Standard,1064,5,23,1,5,Net Banking,No
+CUST0291,46,Male,Standard,337,36,22,71,6,Credit Card,No
+CUST0292,35,Male,Standard,1194,46,13,94,3,Net Banking,No
+CUST0293,63,Male,Basic,633,42,12,50,7,Credit Card,No
+CUST0294,35,Female,Premium,707,49,24,73,5,UPI,No
+CUST0295,19,Male,Standard,471,42,30,61,0,Net Banking,No
+CUST0296,52,Female,Standard,1321,58,1,35,0,UPI,No
+CUST0297,33,Female,Basic,302,39,2,8,8,UPI,No
+CUST0298,58,Female,Basic,1436,16,25,24,9,Credit Card,No
+CUST0299,53,Male,Basic,960,33,23,83,5,Net Banking,No
+CUST0300,50,Male,Basic,985,49,29,36,9,Net Banking,No
+CUST0301,21,Male,Standard,363,21,21,50,7,UPI,No
+CUST0302,50,Male,Standard,1197,9,9,43,6,UPI,No
+CUST0303,31,Female,Standard,718,6,8,27,5,Credit Card,Yes
+CUST0304,38,Female,Premium,715,51,25,32,3,Debit Card,No
+CUST0305,37,Female,Premium,855,45,19,78,6,Debit Card,Yes
+CUST0306,25,Male,Standard,811,35,7,18,8,UPI,Yes
+CUST0307,24,Female,Premium,362,39,9,28,10,Debit Card,No
+CUST0308,20,Male,Basic,262,22,18,29,9,Debit Card,Yes
+CUST0309,34,Female,Basic,1313,41,2,16,9,Debit Card,No
+CUST0310,50,Male,Basic,1339,54,23,99,6,Debit Card,No
+CUST0311,29,Male,Standard,465,5,4,47,0,UPI,No
+CUST0312,39,Female,Premium,1362,42,2,59,9,Debit Card,No
+CUST0313,39,Female,Basic,444,23,25,31,8,Debit Card,No
+CUST0314,63,Female,Premium,593,17,26,4,3,Credit Card,No
+CUST0315,47,Female,Basic,674,12,15,37,2,UPI,No
+CUST0316,55,Male,Premium,1175,23,16,17,3,Net Banking,No
+CUST0317,55,Female,Basic,1406,16,14,39,3,Net Banking,No
+CUST0318,62,Female,Basic,1242,3,2,48,9,Credit Card,No
+CUST0319,25,Female,Standard,756,30,11,46,10,Credit Card,No
+CUST0320,44,Male,Basic,1216,57,8,90,1,UPI,No
+CUST0321,44,Male,Basic,1081,22,20,48,0,Net Banking,No
+CUST0322,51,Female,Basic,345,9,11,39,9,Debit Card,Yes
+CUST0323,38,Male,Premium,864,29,25,4,0,Credit Card,No
+CUST0324,47,Female,Standard,818,47,14,30,7,Net Banking,No
+CUST0325,50,Male,Basic,1018,37,1,30,1,UPI,No
+CUST0326,45,Male,Standard,1062,23,22,22,9,Debit Card,No
+CUST0327,64,Male,Standard,780,13,30,75,4,UPI,No
+CUST0328,50,Male,Basic,1221,32,17,66,3,Credit Card,No
+CUST0329,22,Female,Standard,893,46,19,12,7,Net Banking,No
+CUST0330,36,Female,Basic,1450,52,11,94,1,Net Banking,Yes
+CUST0331,21,Female,Basic,1324,47,22,36,9,Net Banking,No
+CUST0332,52,Male,Standard,1438,48,3,18,8,Net Banking,No
+CUST0333,34,Female,Basic,605,23,22,90,6,Debit Card,No
+CUST0334,61,Female,Standard,597,45,15,53,6,Debit Card,Yes
+CUST0335,45,Female,Standard,913,17,22,71,0,UPI,No
+CUST0336,47,Male,Basic,902,55,15,1,1,Debit Card,No
+CUST0337,46,Male,Standard,959,40,0,58,3,Credit Card,No
+CUST0338,63,Male,Basic,697,21,21,90,3,Credit Card,No
+CUST0339,23,Female,Premium,1172,2,24,87,10,Net Banking,No
+CUST0340,52,Female,Standard,280,37,1,90,2,Credit Card,No
+CUST0341,58,Female,Premium,802,6,29,6,6,UPI,No
+CUST0342,54,Male,Standard,970,44,2,70,7,Debit Card,No
+CUST0343,41,Male,Basic,1101,18,25,44,1,Debit Card,No
+CUST0344,46,Female,Standard,563,30,20,72,3,Debit Card,No
+CUST0345,63,Male,Premium,361,22,24,24,2,Credit Card,No
+CUST0346,48,Male,Standard,1270,54,19,86,1,Debit Card,No
+CUST0347,52,Male,Premium,709,33,16,19,5,Net Banking,No
+CUST0348,50,Male,Premium,314,30,19,18,3,Net Banking,No
+CUST0349,38,Female,Basic,1139,17,21,95,5,Net Banking,No
+CUST0350,49,Male,Basic,535,43,20,30,1,Credit Card,No
+CUST0351,40,Male,Standard,1079,32,29,42,3,Debit Card,No
+CUST0352,50,Male,Standard,935,42,28,33,10,Credit Card,No
+CUST0353,20,Male,Premium,1038,51,0,74,5,Debit Card,No
+CUST0354,35,Female,Premium,345,14,19,12,4,UPI,No
+CUST0355,42,Female,Basic,641,58,5,94,2,UPI,No
+CUST0356,59,Male,Basic,1035,10,28,27,7,Credit Card,No
+CUST0357,48,Male,Premium,1235,47,14,39,6,Net Banking,No
+CUST0358,20,Male,Basic,1141,60,25,9,2,Credit Card,No
+CUST0359,57,Male,Premium,485,51,25,21,5,Net Banking,No
+CUST0360,63,Male,Standard,918,36,13,76,3,Debit Card,No
+CUST0361,41,Male,Standard,1336,34,19,29,10,Net Banking,No
+CUST0362,49,Female,Basic,678,9,14,33,4,Net Banking,No
+CUST0363,64,Male,Standard,220,42,13,62,10,Debit Card,No
+CUST0364,39,Female,Standard,881,28,24,15,4,UPI,No
+CUST0365,40,Female,Standard,1104,11,20,2,6,Debit Card,No
+CUST0366,19,Male,Basic,518,14,23,52,10,Credit Card,No
+CUST0367,44,Female,Standard,324,39,24,44,4,Credit Card,No
+CUST0368,59,Female,Premium,475,55,25,54,10,Credit Card,Yes
+CUST0369,19,Female,Basic,1426,47,4,18,2,Credit Card,No
+CUST0370,43,Female,Basic,392,54,5,3,9,Credit Card,No
+CUST0371,34,Female,Basic,894,19,16,7,4,UPI,No
+CUST0372,57,Female,Standard,255,54,10,43,6,UPI,No
+CUST0373,50,Male,Standard,1385,15,15,82,4,Net Banking,No
+CUST0374,26,Female,Standard,217,28,11,38,4,Credit Card,No
+CUST0375,60,Female,Basic,462,24,14,37,8,Debit Card,No
+CUST0376,56,Female,Basic,992,8,22,58,2,Credit Card,No
+CUST0377,46,Male,Standard,311,43,3,33,5,UPI,No
+CUST0378,59,Female,Standard,740,9,26,59,0,Credit Card,No
+CUST0379,43,Male,Premium,845,47,17,95,9,UPI,No
+CUST0380,52,Female,Basic,777,33,20,11,4,Net Banking,No
+CUST0381,42,Male,Standard,1287,33,27,68,7,Net Banking,No
+CUST0382,41,Male,Standard,223,19,2,82,4,Net Banking,No
+CUST0383,30,Female,Standard,199,3,21,68,8,UPI,No
+CUST0384,24,Female,Standard,1109,10,7,98,10,Credit Card,Yes
+CUST0385,53,Male,Standard,339,40,22,93,5,Credit Card,No
+CUST0386,62,Female,Premium,846,47,2,88,7,Debit Card,No
+CUST0387,37,Male,Basic,386,42,7,22,9,UPI,No
+CUST0388,18,Male,Basic,1350,1,17,66,7,Debit Card,No
+CUST0389,25,Male,Standard,399,29,9,44,2,Net Banking,Yes
+CUST0390,63,Male,Standard,1349,50,24,6,6,Credit Card,No
+CUST0391,33,Male,Basic,455,34,19,42,6,UPI,No
+CUST0392,31,Female,Basic,745,51,16,25,9,Debit Card,No
+CUST0393,29,Male,Basic,392,13,7,57,5,Debit Card,No
+CUST0394,40,Male,Premium,901,54,22,85,6,Debit Card,No
+CUST0395,32,Female,Basic,1326,1,10,55,1,Credit Card,No
+CUST0396,45,Male,Basic,1487,34,28,16,8,Credit Card,No
+CUST0397,51,Female,Basic,1000,29,4,95,9,Credit Card,Yes
+CUST0398,19,Female,Basic,1140,48,25,14,9,UPI,No
+CUST0399,49,Female,Basic,1482,47,12,39,0,Credit Card,No
+CUST0400,40,Male,Standard,612,13,20,28,0,UPI,No
+CUST0401,39,Male,Basic,1297,48,22,96,2,Debit Card,No
+CUST0402,42,Male,Premium,1108,49,4,92,2,Debit Card,No
+CUST0403,39,Female,Basic,386,53,23,51,0,Net Banking,No
+CUST0404,39,Male,Standard,243,29,26,49,6,Credit Card,No
+CUST0405,59,Female,Premium,281,39,12,9,3,Debit Card,No
+CUST0406,23,Male,Standard,1345,24,5,58,9,Credit Card,No
+CUST0407,32,Female,Standard,556,26,28,45,1,UPI,No
+CUST0408,60,Male,Basic,1288,17,4,22,9,Debit Card,No
+CUST0409,54,Male,Basic,1134,7,8,32,4,Credit Card,No
+CUST0410,50,Male,Standard,573,13,26,69,5,Debit Card,No
+CUST0411,25,Female,Premium,360,5,15,87,8,Debit Card,Yes
+CUST0412,61,Female,Standard,1410,26,1,69,3,Credit Card,No
+CUST0413,61,Male,Standard,520,49,0,42,1,Debit Card,No
+CUST0414,22,Male,Standard,648,3,7,53,4,Debit Card,Yes
+CUST0415,56,Female,Standard,1235,7,27,96,2,Debit Card,No
+CUST0416,21,Female,Basic,382,58,18,59,1,Debit Card,No
+CUST0417,23,Female,Standard,309,49,29,74,0,UPI,No
+CUST0418,62,Male,Premium,706,39,10,39,9,Debit Card,No
+CUST0419,49,Female,Basic,493,53,27,15,1,Net Banking,No
+CUST0420,47,Male,Standard,1102,1,11,71,5,Debit Card,Yes
+CUST0421,64,Female,Basic,1437,49,11,29,7,Credit Card,No
+CUST0422,52,Male,Standard,1172,17,6,3,2,Net Banking,No
+CUST0423,57,Female,Basic,830,43,25,83,10,UPI,No
+CUST0424,33,Female,Standard,1249,25,12,10,8,Net Banking,No
+CUST0425,30,Female,Premium,931,59,26,92,8,Net Banking,No
+CUST0426,59,Female,Basic,1453,3,7,29,1,Net Banking,No
+CUST0427,47,Female,Standard,519,15,30,79,7,Credit Card,No
+CUST0428,36,Male,Premium,1111,29,28,35,9,Credit Card,No
+CUST0429,34,Female,Premium,1455,53,28,6,10,Credit Card,No
+CUST0430,36,Female,Basic,635,43,21,12,4,UPI,No
+CUST0431,45,Female,Basic,979,32,27,38,3,Credit Card,No
+CUST0432,43,Male,Basic,1275,26,25,77,9,Credit Card,No
+CUST0433,54,Female,Premium,924,60,29,93,4,Net Banking,No
+CUST0434,43,Male,Premium,229,16,8,19,3,Credit Card,No
+CUST0435,40,Female,Standard,535,25,6,67,7,Debit Card,No
+CUST0436,26,Female,Premium,381,54,30,8,3,Credit Card,Yes
+CUST0437,29,Male,Standard,1245,28,25,8,9,UPI,No
+CUST0438,18,Female,Standard,742,9,20,84,5,UPI,No
+CUST0439,18,Male,Basic,1296,56,23,47,1,Debit Card,No
+CUST0440,64,Male,Premium,1232,56,14,4,4,UPI,No
+CUST0441,51,Female,Basic,858,1,1,51,5,UPI,Yes
+CUST0442,49,Male,Premium,358,29,22,85,4,Net Banking,No
+CUST0443,42,Female,Premium,1236,57,30,67,1,Debit Card,No
+CUST0444,57,Female,Standard,1400,22,19,45,6,Net Banking,No
+CUST0445,62,Male,Basic,610,16,24,8,3,Net Banking,No
+CUST0446,18,Male,Basic,1210,41,11,87,7,Credit Card,No
+CUST0447,33,Male,Basic,251,51,0,16,6,Debit Card,Yes
+CUST0448,56,Male,Basic,606,44,22,77,6,Credit Card,No
+CUST0449,22,Female,Basic,1045,51,21,67,8,Credit Card,No
+CUST0450,39,Female,Premium,1244,54,7,9,0,Net Banking,No
+CUST0451,46,Male,Standard,1252,41,4,60,9,UPI,Yes
+CUST0452,20,Female,Basic,901,7,14,78,5,Debit Card,No
+CUST0453,29,Female,Basic,458,14,0,77,5,UPI,No
+CUST0454,43,Female,Standard,1427,29,0,71,5,Net Banking,Yes
+CUST0455,33,Female,Standard,1281,19,24,15,5,Net Banking,No
+CUST0456,54,Male,Standard,974,19,30,71,9,Net Banking,No
+CUST0457,39,Male,Premium,1234,2,9,98,6,Net Banking,No
+CUST0458,46,Female,Standard,1048,41,21,41,9,Net Banking,No
+CUST0459,31,Male,Premium,552,45,9,22,5,Net Banking,No
+CUST0460,45,Male,Premium,1297,15,20,24,0,UPI,No
+CUST0461,22,Male,Basic,1071,3,14,44,2,Credit Card,No
+CUST0462,64,Female,Premium,1189,11,16,1,1,UPI,Yes
+CUST0463,47,Female,Basic,1463,53,21,10,5,Debit Card,No
+CUST0464,63,Female,Premium,1216,46,5,80,7,UPI,No
+CUST0465,22,Male,Basic,1376,30,2,72,2,Net Banking,No
+CUST0466,29,Female,Premium,1318,57,12,56,9,UPI,No
+CUST0467,33,Female,Premium,492,40,15,89,7,Credit Card,No
+CUST0468,43,Male,Premium,407,18,7,50,7,Debit Card,Yes
+CUST0469,43,Female,Premium,1310,51,29,12,4,UPI,No
+CUST0470,38,Female,Basic,1016,48,14,89,7,Credit Card,No
+CUST0471,56,Male,Basic,588,2,16,81,5,UPI,No
+CUST0472,53,Male,Standard,523,32,16,60,4,Debit Card,No
+CUST0473,50,Male,Basic,1138,8,21,26,8,UPI,Yes
+CUST0474,47,Female,Standard,1087,22,25,78,6,Net Banking,No
+CUST0475,54,Female,Basic,1379,6,12,41,7,UPI,No
+CUST0476,40,Female,Premium,866,12,16,36,0,Credit Card,No
+CUST0477,27,Male,Standard,831,47,5,23,10,UPI,No
+CUST0478,22,Male,Premium,775,57,16,43,1,Credit Card,No
+CUST0479,53,Female,Basic,335,40,15,6,7,Debit Card,No
+CUST0480,51,Female,Premium,626,36,13,69,8,UPI,No
+CUST0481,48,Male,Premium,810,15,12,43,3,Debit Card,No
+CUST0482,27,Male,Standard,1109,28,5,25,9,Debit Card,No
+CUST0483,36,Male,Standard,1017,52,2,18,10,UPI,No
+CUST0484,49,Male,Premium,339,57,13,62,9,Credit Card,No
+CUST0485,18,Female,Basic,1305,49,13,13,8,Debit Card,No
+CUST0486,22,Male,Standard,375,45,14,43,3,Debit Card,No
+CUST0487,62,Female,Basic,396,18,7,78,9,UPI,No
+CUST0488,21,Female,Basic,822,2,28,28,9,UPI,Yes
+CUST0489,33,Female,Basic,889,13,14,18,9,UPI,No
+CUST0490,41,Male,Basic,599,45,21,59,8,UPI,No
+CUST0491,33,Male,Basic,669,54,28,60,10,UPI,No
+CUST0492,19,Male,Basic,416,15,26,63,6,Net Banking,No
+CUST0493,45,Male,Premium,1127,20,12,57,1,UPI,Yes
+CUST0494,49,Female,Standard,830,29,16,92,8,Credit Card,No
+CUST0495,44,Male,Premium,1149,59,30,51,3,Debit Card,No
+CUST0496,37,Male,Standard,1104,42,20,56,7,Credit Card,No
+CUST0497,41,Female,Basic,373,29,23,27,6,Credit Card,No
+CUST0498,29,Male,Standard,221,3,2,32,6,Net Banking,No
+CUST0499,52,Female,Standard,433,19,27,9,7,UPI,No
+CUST0500,50,Female,Basic,1235,3,5,96,0,Debit Card,No
+CUST0501,50,Female,Standard,1323,54,4,84,4,Credit Card,No
+CUST0502,60,Female,Basic,1127,14,21,92,1,UPI,No
+CUST0503,54,Female,Standard,721,40,25,97,1,UPI,No
+CUST0504,29,Female,Standard,629,59,16,68,0,Net Banking,No
+CUST0505,20,Female,Basic,991,55,22,46,4,Net Banking,No
+CUST0506,18,Female,Basic,731,4,24,98,1,Net Banking,No
+CUST0507,50,Male,Premium,1177,59,1,67,3,Debit Card,No
+CUST0508,57,Male,Standard,1008,60,25,26,2,Credit Card,No
+CUST0509,27,Male,Basic,1111,52,14,8,2,Net Banking,No
+CUST0510,60,Male,Premium,1323,11,4,6,1,Net Banking,Yes
+CUST0511,61,Female,Basic,1069,58,25,80,5,Net Banking,No
+CUST0512,46,Male,Standard,738,31,19,24,1,Credit Card,No
+CUST0513,30,Female,Premium,1222,43,5,48,7,Credit Card,No
+CUST0514,29,Male,Basic,425,32,5,94,7,Net Banking,No
+CUST0515,48,Male,Basic,1458,27,26,45,4,Net Banking,Yes
+CUST0516,63,Male,Basic,1071,30,17,13,9,UPI,No
+CUST0517,19,Female,Basic,1090,43,17,69,6,Net Banking,No
+CUST0518,52,Male,Basic,1235,2,3,25,3,Debit Card,No
+CUST0519,40,Female,Standard,408,49,16,20,0,Debit Card,No
+CUST0520,34,Female,Basic,939,9,24,82,10,Net Banking,No
+CUST0521,43,Male,Standard,595,28,13,82,1,Credit Card,No
+CUST0522,25,Male,Premium,1322,31,13,66,9,UPI,No
+CUST0523,46,Male,Premium,229,60,12,74,9,Credit Card,No
+CUST0524,43,Female,Standard,1096,34,6,45,3,Net Banking,No
+CUST0525,27,Male,Basic,847,56,11,47,0,Debit Card,No
+CUST0526,43,Female,Standard,527,15,22,63,7,UPI,No
+CUST0527,51,Female,Standard,1388,48,14,76,8,Credit Card,No
+CUST0528,58,Male,Standard,1150,25,18,77,3,Credit Card,Yes
+CUST0529,24,Male,Basic,1322,36,30,55,9,Net Banking,No
+CUST0530,21,Female,Premium,819,8,10,75,2,UPI,No
+CUST0531,62,Female,Standard,1395,9,14,19,1,Debit Card,No
+CUST0532,28,Female,Basic,360,58,11,35,4,Net Banking,No
+CUST0533,46,Male,Basic,974,58,2,53,2,UPI,No
+CUST0534,53,Female,Standard,1485,37,16,26,9,Credit Card,No
+CUST0535,42,Male,Premium,472,48,2,14,6,Net Banking,No
+CUST0536,38,Female,Standard,1225,45,18,45,10,Credit Card,Yes
+CUST0537,53,Female,Premium,1250,39,19,44,5,Credit Card,No
+CUST0538,27,Male,Basic,524,32,3,88,0,Net Banking,No
+CUST0539,54,Female,Standard,1138,58,2,65,7,Net Banking,No
+CUST0540,26,Male,Standard,1371,52,25,51,1,Net Banking,No
+CUST0541,41,Male,Basic,738,17,15,43,4,Net Banking,No
+CUST0542,52,Female,Basic,686,35,11,86,8,Net Banking,No
+CUST0543,52,Male,Premium,1020,37,7,23,7,Credit Card,No
+CUST0544,53,Male,Basic,1287,19,23,56,1,Debit Card,No
+CUST0545,35,Female,Standard,554,44,28,19,8,Debit Card,No
+CUST0546,56,Male,Basic,1474,29,28,82,4,Net Banking,No
+CUST0547,49,Male,Basic,433,59,16,76,9,Credit Card,No
+CUST0548,41,Male,Basic,425,7,6,55,5,Debit Card,No
+CUST0549,40,Female,Premium,247,28,10,92,2,Debit Card,No
+CUST0550,49,Male,Premium,316,9,17,92,2,Debit Card,No
+CUST0551,54,Female,Premium,252,28,0,60,9,Credit Card,Yes
+CUST0552,29,Female,Standard,763,6,2,59,7,Net Banking,No
+CUST0553,30,Male,Basic,1266,29,3,33,10,Net Banking,Yes
+CUST0554,40,Male,Standard,251,58,12,19,9,Net Banking,No
+CUST0555,42,Male,Standard,756,17,5,28,9,UPI,Yes
+CUST0556,52,Female,Premium,1324,16,25,52,1,UPI,No
+CUST0557,58,Male,Basic,1066,23,13,49,10,UPI,No
+CUST0558,47,Male,Standard,596,31,4,37,1,Credit Card,No
+CUST0559,34,Male,Basic,1360,3,15,26,4,Debit Card,No
+CUST0560,37,Male,Basic,873,21,14,99,5,Debit Card,Yes
+CUST0561,42,Male,Standard,585,26,14,98,1,Credit Card,No
+CUST0562,39,Female,Standard,309,36,29,99,4,Credit Card,No
+CUST0563,30,Female,Basic,812,42,3,40,6,Net Banking,No
+CUST0564,36,Male,Basic,215,37,7,80,9,Net Banking,Yes
+CUST0565,53,Male,Standard,1404,53,26,38,9,UPI,No
+CUST0566,29,Male,Premium,1082,22,15,77,7,UPI,No
+CUST0567,58,Male,Premium,739,42,27,87,6,Credit Card,Yes
+CUST0568,36,Female,Premium,369,12,15,54,7,UPI,No
+CUST0569,29,Male,Premium,607,42,29,22,8,Debit Card,No
+CUST0570,26,Female,Basic,938,13,3,16,4,Credit Card,No
+CUST0571,24,Female,Standard,1410,11,12,28,4,Credit Card,No
+CUST0572,45,Male,Standard,1056,54,25,35,10,Debit Card,No
+CUST0573,31,Female,Basic,428,16,27,60,9,Net Banking,No
+CUST0574,48,Female,Premium,317,8,12,45,3,Net Banking,Yes
+CUST0575,36,Female,Basic,1378,40,1,46,8,Debit Card,No
+CUST0576,64,Female,Premium,982,59,30,72,4,Debit Card,No
+CUST0577,33,Male,Standard,663,57,2,55,1,UPI,No
+CUST0578,22,Male,Standard,302,40,21,86,9,Credit Card,No
+CUST0579,52,Female,Standard,896,45,7,85,7,UPI,Yes
+CUST0580,29,Male,Premium,373,59,23,26,6,Debit Card,No
+CUST0581,42,Male,Standard,943,2,14,85,7,UPI,No
+CUST0582,38,Male,Standard,1356,30,10,25,2,Debit Card,No
+CUST0583,53,Male,Basic,863,30,30,65,3,UPI,No
+CUST0584,40,Male,Standard,231,12,8,6,4,UPI,Yes
+CUST0585,33,Female,Basic,253,10,6,23,5,Net Banking,No
+CUST0586,56,Male,Standard,717,44,12,64,0,Debit Card,No
+CUST0587,62,Male,Standard,954,11,1,87,3,UPI,No
+CUST0588,59,Male,Standard,210,15,7,43,10,Credit Card,No
+CUST0589,56,Male,Basic,918,16,6,23,9,UPI,No
+CUST0590,31,Female,Basic,753,17,23,96,4,UPI,No
+CUST0591,48,Female,Standard,571,26,11,30,6,Credit Card,No
+CUST0592,22,Female,Basic,682,2,18,77,4,Debit Card,No
+CUST0593,52,Female,Basic,1171,50,6,18,0,Net Banking,No
+CUST0594,40,Male,Basic,1450,12,9,87,10,Net Banking,No
+CUST0595,46,Female,Premium,821,51,28,79,6,Net Banking,No
+CUST0596,60,Male,Standard,505,26,24,97,7,Credit Card,No
+CUST0597,28,Male,Basic,655,23,15,21,6,UPI,No
+CUST0598,35,Male,Basic,358,18,2,57,10,Debit Card,No
+CUST0599,64,Male,Basic,529,32,29,23,3,UPI,No
+CUST0600,29,Male,Premium,974,49,9,91,7,Net Banking,No
+CUST0601,26,Female,Standard,423,38,5,45,4,UPI,Yes
+CUST0602,27,Female,Basic,1181,57,17,44,9,Credit Card,No
+CUST0603,61,Female,Basic,927,47,17,82,8,Credit Card,No
+CUST0604,34,Female,Basic,1267,3,4,88,9,Debit Card,No
+CUST0605,55,Male,Standard,1436,38,20,47,4,Debit Card,No
+CUST0606,24,Female,Premium,1281,3,28,40,0,Net Banking,No
+CUST0607,63,Male,Basic,842,30,6,51,8,Debit Card,No
+CUST0608,30,Female,Basic,814,1,27,42,4,UPI,No
+CUST0609,57,Male,Basic,393,30,1,7,5,Credit Card,No
+CUST0610,59,Male,Premium,687,45,10,50,3,Credit Card,No
+CUST0611,26,Female,Basic,355,32,29,48,5,Credit Card,No
+CUST0612,44,Male,Premium,808,28,12,84,7,Debit Card,No
+CUST0613,19,Male,Standard,1448,21,22,91,2,Credit Card,No
+CUST0614,22,Female,Basic,610,58,4,6,4,Credit Card,No
+CUST0615,46,Male,Basic,1427,46,29,91,1,Credit Card,No
+CUST0616,54,Female,Basic,1301,13,5,9,1,Net Banking,No
+CUST0617,55,Female,Standard,1346,27,23,57,6,Net Banking,No
+CUST0618,36,Female,Premium,669,36,25,31,9,Debit Card,No
+CUST0619,25,Male,Standard,1440,7,28,21,9,Credit Card,No
+CUST0620,62,Male,Standard,714,22,13,90,10,Debit Card,No
+CUST0621,18,Male,Basic,1326,10,11,40,9,Credit Card,No
+CUST0622,39,Female,Premium,591,39,3,45,5,Credit Card,Yes
+CUST0623,34,Male,Premium,829,53,28,77,3,Credit Card,No
+CUST0624,24,Female,Basic,806,15,22,49,4,Debit Card,No
+CUST0625,42,Female,Premium,1178,15,5,87,0,Debit Card,No
+CUST0626,62,Male,Standard,632,4,9,20,6,Credit Card,No
+CUST0627,21,Female,Standard,1365,32,17,92,7,UPI,No
+CUST0628,53,Male,Standard,738,23,14,17,8,Debit Card,No
+CUST0629,23,Male,Premium,476,55,7,28,7,Net Banking,No
+CUST0630,48,Male,Standard,431,6,25,41,4,Debit Card,No
+CUST0631,36,Male,Basic,1312,24,8,66,2,Credit Card,No
+CUST0632,61,Male,Basic,1421,20,4,25,9,UPI,No
+CUST0633,56,Female,Premium,560,58,9,58,10,Credit Card,No
+CUST0634,44,Female,Basic,224,37,19,41,8,Net Banking,No
+CUST0635,27,Female,Basic,1247,20,5,6,5,Debit Card,Yes
+CUST0636,43,Male,Standard,705,12,15,75,4,Debit Card,No
+CUST0637,36,Male,Standard,465,33,23,38,2,Credit Card,No
+CUST0638,56,Male,Standard,659,28,26,6,5,Credit Card,No
+CUST0639,20,Female,Premium,654,8,30,45,2,Net Banking,No
+CUST0640,62,Male,Basic,1290,1,2,75,9,UPI,Yes
+CUST0641,30,Female,Basic,1205,37,9,14,5,Net Banking,No
+CUST0642,45,Female,Basic,1061,22,10,66,3,UPI,No
+CUST0643,37,Male,Premium,689,6,10,40,1,Debit Card,No
+CUST0644,45,Male,Standard,1271,21,16,3,7,UPI,No
+CUST0645,25,Female,Basic,762,32,3,99,3,UPI,No
+CUST0646,58,Male,Premium,1324,35,30,97,8,Debit Card,No
+CUST0647,56,Female,Premium,414,15,3,24,6,Debit Card,No
+CUST0648,18,Male,Premium,757,5,16,19,1,Debit Card,No
+CUST0649,20,Male,Premium,357,60,8,18,3,Net Banking,No
+CUST0650,30,Female,Basic,687,56,18,64,4,Debit Card,No
+CUST0651,45,Male,Premium,884,46,4,88,2,Credit Card,No
+CUST0652,42,Female,Standard,1464,50,21,35,8,Debit Card,No
+CUST0653,50,Male,Premium,992,48,23,62,4,Debit Card,No
+CUST0654,55,Female,Standard,203,6,5,1,1,Debit Card,No
+CUST0655,23,Female,Premium,559,25,2,100,10,UPI,No
+CUST0656,61,Male,Standard,657,56,21,25,2,Net Banking,No
+CUST0657,62,Female,Basic,446,46,0,45,8,Debit Card,No
+CUST0658,49,Male,Standard,1144,59,19,49,6,Net Banking,No
+CUST0659,62,Male,Premium,620,56,21,98,1,Credit Card,No
+CUST0660,64,Male,Premium,213,40,15,89,8,Credit Card,No
+CUST0661,38,Female,Basic,934,29,22,16,3,Debit Card,No
+CUST0662,33,Female,Basic,1344,7,10,98,8,Credit Card,No
+CUST0663,38,Male,Basic,475,40,12,93,1,Net Banking,No
+CUST0664,28,Male,Standard,651,13,26,19,9,UPI,No
+CUST0665,54,Female,Premium,796,38,9,23,3,Debit Card,No
+CUST0666,53,Male,Basic,644,18,2,83,4,Credit Card,Yes
+CUST0667,52,Male,Standard,408,2,8,25,1,Net Banking,No
+CUST0668,36,Female,Premium,912,8,27,16,9,Net Banking,No
+CUST0669,37,Male,Standard,500,11,11,54,0,Credit Card,No
+CUST0670,35,Female,Standard,1445,33,22,73,6,Net Banking,No
+CUST0671,64,Male,Standard,201,54,13,1,9,Net Banking,No
+CUST0672,58,Female,Standard,1188,38,0,42,0,Debit Card,No
+CUST0673,31,Male,Basic,1315,48,17,19,10,Net Banking,No
+CUST0674,32,Male,Standard,718,27,16,97,10,Credit Card,No
+CUST0675,48,Female,Standard,691,20,26,34,7,Debit Card,No
+CUST0676,18,Male,Premium,1457,12,8,80,2,Credit Card,No
+CUST0677,20,Female,Standard,818,43,8,55,9,UPI,No
+CUST0678,33,Male,Premium,1383,31,22,18,5,Credit Card,No
+CUST0679,40,Female,Basic,529,27,9,34,6,Credit Card,No
+CUST0680,28,Female,Standard,531,32,18,89,9,Debit Card,No
+CUST0681,29,Female,Basic,248,10,28,45,0,Net Banking,No
+CUST0682,27,Female,Basic,1061,3,14,6,5,Credit Card,No
+CUST0683,49,Male,Standard,470,45,4,21,6,Debit Card,No
+CUST0684,33,Male,Premium,778,27,14,70,5,UPI,No
+CUST0685,25,Female,Basic,1474,35,19,96,3,Debit Card,No
+CUST0686,55,Female,Standard,758,31,22,48,0,Debit Card,No
+CUST0687,29,Female,Premium,894,15,29,39,10,Net Banking,No
+CUST0688,41,Male,Basic,1312,16,24,31,8,Credit Card,No
+CUST0689,45,Male,Standard,644,13,27,10,3,UPI,No
+CUST0690,25,Male,Standard,1215,49,1,30,6,Debit Card,No
+CUST0691,45,Male,Standard,1361,35,12,18,6,Credit Card,No
+CUST0692,53,Female,Basic,555,52,23,60,1,Credit Card,No
+CUST0693,43,Female,Basic,472,11,15,88,0,Debit Card,No
+CUST0694,25,Female,Premium,1241,59,14,73,7,Credit Card,No
+CUST0695,45,Male,Standard,509,21,24,95,7,Debit Card,No
+CUST0696,45,Male,Basic,1068,51,9,15,6,Debit Card,No
+CUST0697,54,Male,Premium,1084,54,13,4,7,Debit Card,No
+CUST0698,58,Female,Basic,352,11,9,63,2,UPI,No
+CUST0699,53,Female,Standard,1482,30,24,40,10,Debit Card,No
+CUST0700,44,Male,Basic,818,60,13,9,1,Net Banking,No
+CUST0701,34,Female,Premium,1081,48,25,9,6,Credit Card,No
+CUST0702,26,Male,Basic,995,53,29,26,7,UPI,No
+CUST0703,50,Male,Basic,323,35,22,4,0,Credit Card,No
+CUST0704,37,Female,Basic,1495,22,30,81,9,UPI,No
+CUST0705,30,Male,Basic,817,38,8,16,8,Net Banking,No
+CUST0706,45,Female,Premium,443,31,24,15,10,UPI,No
+CUST0707,46,Male,Premium,1046,14,13,99,3,UPI,No
+CUST0708,30,Female,Basic,648,24,2,52,3,UPI,No
+CUST0709,63,Female,Standard,1128,50,19,69,2,Credit Card,No
+CUST0710,52,Female,Standard,1469,49,15,5,5,Debit Card,No
+CUST0711,23,Male,Premium,718,32,1,20,0,Credit Card,No
+CUST0712,35,Male,Standard,1363,36,9,79,5,Debit Card,No
+CUST0713,22,Female,Basic,560,32,2,18,1,Credit Card,No
+CUST0714,64,Female,Standard,206,55,10,2,8,Net Banking,No
+CUST0715,42,Male,Standard,676,15,10,93,1,Net Banking,No
+CUST0716,19,Male,Basic,693,43,20,13,6,UPI,No
+CUST0717,27,Male,Standard,1031,58,20,4,0,Net Banking,No
+CUST0718,47,Female,Basic,1261,35,21,42,6,UPI,No
+CUST0719,62,Male,Premium,791,3,12,74,4,Debit Card,No
+CUST0720,22,Male,Basic,385,16,6,61,7,Net Banking,No
+CUST0721,50,Female,Standard,952,5,22,95,3,Debit Card,No
+CUST0722,18,Male,Standard,291,21,16,8,9,Credit Card,No
+CUST0723,35,Male,Standard,284,10,29,67,6,Debit Card,No
+CUST0724,49,Male,Basic,1266,19,1,63,5,Credit Card,Yes
+CUST0725,64,Female,Standard,335,25,11,9,4,Debit Card,No
+CUST0726,28,Female,Standard,619,4,24,94,3,Debit Card,No
+CUST0727,38,Female,Standard,272,29,9,11,6,Net Banking,No
+CUST0728,43,Female,Standard,1378,19,17,99,4,Debit Card,No
+CUST0729,42,Female,Standard,1477,43,21,42,4,Net Banking,No
+CUST0730,39,Female,Premium,369,2,26,13,0,Net Banking,No
+CUST0731,44,Female,Basic,368,10,10,36,1,UPI,No
+CUST0732,30,Male,Premium,1070,43,15,13,4,UPI,No
+CUST0733,50,Male,Standard,520,25,16,12,2,Credit Card,No
+CUST0734,51,Female,Basic,654,20,18,37,1,Debit Card,No
+CUST0735,58,Male,Basic,1142,48,17,74,3,Credit Card,No
+CUST0736,52,Male,Basic,988,19,2,73,3,Debit Card,No
+CUST0737,18,Female,Premium,811,23,20,52,3,UPI,No
+CUST0738,38,Male,Standard,1377,24,26,71,3,UPI,No
+CUST0739,23,Male,Premium,1087,11,25,2,2,Debit Card,No
+CUST0740,45,Male,Standard,547,46,15,56,6,Debit Card,No
+CUST0741,34,Male,Standard,1395,34,5,60,8,UPI,No
+CUST0742,22,Male,Basic,208,55,24,23,4,UPI,No
+CUST0743,48,Female,Basic,938,28,11,40,3,Credit Card,No
+CUST0744,22,Female,Standard,1487,5,10,64,10,UPI,No
+CUST0745,55,Female,Basic,1469,59,14,85,1,Debit Card,No
+CUST0746,20,Male,Basic,865,5,14,23,1,Credit Card,No
+CUST0747,40,Female,Standard,744,51,15,29,4,Debit Card,No
+CUST0748,54,Male,Standard,327,21,9,78,6,Net Banking,Yes
+CUST0749,54,Male,Premium,799,12,11,90,9,Credit Card,No
+CUST0750,27,Male,Premium,803,50,27,51,9,Debit Card,No
+CUST0751,27,Male,Standard,525,4,12,69,8,UPI,Yes
+CUST0752,36,Female,Standard,1178,54,3,95,6,Net Banking,No
+CUST0753,34,Female,Standard,602,49,6,89,4,Debit Card,No
+CUST0754,38,Male,Premium,827,42,21,31,9,Credit Card,No
+CUST0755,31,Female,Basic,916,20,1,50,9,Debit Card,Yes
+CUST0756,26,Male,Standard,1239,38,25,20,9,Net Banking,No
+CUST0757,63,Female,Premium,472,25,26,55,5,Credit Card,No
+CUST0758,18,Female,Basic,883,14,26,81,10,Net Banking,No
+CUST0759,62,Male,Standard,314,11,26,2,2,Debit Card,No
+CUST0760,30,Female,Standard,1059,32,14,25,4,UPI,No
+CUST0761,21,Male,Basic,891,11,30,13,7,UPI,No
+CUST0762,18,Female,Basic,1313,18,7,92,0,Debit Card,No
+CUST0763,57,Male,Basic,1304,27,6,70,0,Debit Card,No
+CUST0764,49,Male,Basic,522,55,30,67,6,Debit Card,No
+CUST0765,51,Female,Basic,1159,54,14,58,4,Credit Card,No
+CUST0766,45,Female,Premium,312,18,22,99,4,Net Banking,No
+CUST0767,48,Male,Basic,1280,56,13,82,0,Net Banking,No
+CUST0768,25,Female,Standard,352,23,30,75,8,Net Banking,No
+CUST0769,56,Female,Basic,1488,11,7,84,0,Debit Card,No
+CUST0770,43,Male,Premium,513,21,27,64,4,Net Banking,Yes
+CUST0771,51,Male,Basic,1263,44,11,69,9,Debit Card,No
+CUST0772,20,Female,Standard,303,5,12,83,8,Credit Card,No
+CUST0773,29,Male,Premium,1415,23,29,86,3,UPI,No
+CUST0774,18,Male,Premium,552,41,10,59,7,Debit Card,Yes
+CUST0775,61,Male,Basic,1214,59,16,60,5,Debit Card,No
+CUST0776,22,Female,Premium,931,25,30,83,10,UPI,No
+CUST0777,47,Female,Standard,907,41,28,62,2,UPI,No
+CUST0778,47,Male,Standard,1478,54,16,16,3,Credit Card,No
+CUST0779,34,Female,Basic,849,10,23,88,1,Net Banking,No
+CUST0780,64,Male,Basic,1022,22,3,68,0,Debit Card,No
+CUST0781,40,Female,Standard,1145,19,20,15,7,Net Banking,Yes
+CUST0782,32,Male,Standard,859,1,7,89,0,Debit Card,No
+CUST0783,54,Male,Standard,297,7,4,55,10,Credit Card,No
+CUST0784,38,Female,Standard,786,4,25,35,0,UPI,No
+CUST0785,31,Male,Premium,480,1,15,55,3,Credit Card,No
+CUST0786,19,Female,Basic,601,15,3,14,9,UPI,No
+CUST0787,28,Female,Standard,1331,40,27,49,9,Net Banking,Yes
+CUST0788,56,Male,Basic,898,12,21,83,5,Net Banking,No
+CUST0789,55,Male,Premium,397,22,28,100,8,Credit Card,No
+CUST0790,51,Female,Standard,525,22,14,7,0,UPI,Yes
+CUST0791,55,Male,Premium,352,50,11,30,6,Credit Card,No
+CUST0792,51,Male,Basic,750,47,4,83,9,UPI,No
+CUST0793,35,Male,Basic,603,17,29,49,10,UPI,No
+CUST0794,47,Male,Basic,660,29,22,89,4,Net Banking,No
+CUST0795,32,Male,Basic,330,46,15,16,7,Net Banking,No
+CUST0796,44,Female,Basic,989,14,13,51,6,UPI,No
+CUST0797,51,Female,Premium,1072,50,9,72,3,UPI,No
+CUST0798,55,Male,Basic,282,20,6,82,3,UPI,No
+CUST0799,50,Male,Basic,952,50,12,92,5,Net Banking,No
+CUST0800,41,Male,Premium,826,48,19,80,5,Net Banking,Yes
+CUST0801,32,Female,Standard,1331,33,27,83,8,Debit Card,No
+CUST0802,47,Male,Premium,419,55,28,42,4,UPI,No
+CUST0803,59,Female,Basic,751,59,4,17,7,Debit Card,No
+CUST0804,34,Female,Standard,1369,43,28,63,4,UPI,No
+CUST0805,22,Female,Basic,310,15,2,45,1,Net Banking,No
+CUST0806,46,Male,Basic,813,12,14,77,5,Debit Card,No
+CUST0807,21,Female,Premium,1122,40,3,7,8,Debit Card,Yes
+CUST0808,27,Male,Basic,673,54,14,27,2,Credit Card,Yes
+CUST0809,34,Female,Standard,1034,20,13,10,0,UPI,No
+CUST0810,27,Male,Standard,469,30,19,34,0,Net Banking,No
+CUST0811,34,Female,Basic,619,38,18,36,2,Credit Card,No
+CUST0812,37,Male,Premium,905,3,12,25,9,Credit Card,No
+CUST0813,41,Female,Basic,238,28,9,6,4,UPI,No
+CUST0814,22,Male,Standard,387,56,20,24,2,Credit Card,No
+CUST0815,51,Male,Premium,1386,26,4,18,8,UPI,No
+CUST0816,23,Male,Standard,1192,30,26,87,7,Credit Card,No
+CUST0817,19,Male,Premium,734,13,22,6,2,UPI,No
+CUST0818,30,Female,Basic,1226,13,19,29,8,Net Banking,No
+CUST0819,60,Female,Standard,488,2,28,25,5,UPI,No
+CUST0820,60,Male,Basic,631,37,19,55,6,UPI,Yes
+CUST0821,28,Female,Standard,669,49,24,81,3,Debit Card,No
+CUST0822,64,Male,Premium,1403,38,5,46,3,Net Banking,No
+CUST0823,40,Male,Basic,1470,2,30,24,1,Net Banking,No
+CUST0824,33,Female,Standard,826,36,3,75,4,Net Banking,No
+CUST0825,48,Male,Basic,477,54,1,26,7,Credit Card,No
+CUST0826,28,Male,Standard,1075,26,21,98,6,Debit Card,No
+CUST0827,33,Female,Standard,779,11,15,28,6,Net Banking,Yes
+CUST0828,25,Male,Premium,1061,8,17,3,5,Credit Card,Yes
+CUST0829,21,Male,Standard,452,44,4,75,2,Credit Card,No
+CUST0830,57,Male,Basic,379,40,21,38,4,Credit Card,No
+CUST0831,21,Male,Basic,879,43,3,61,0,Debit Card,No
+CUST0832,42,Female,Basic,1023,22,29,78,6,Credit Card,No
+CUST0833,20,Female,Basic,898,20,12,51,8,Debit Card,No
+CUST0834,49,Female,Basic,764,8,18,90,0,UPI,No
+CUST0835,20,Male,Premium,878,29,22,48,1,Credit Card,No
+CUST0836,44,Male,Standard,589,40,1,21,2,Net Banking,No
+CUST0837,46,Female,Standard,1307,26,12,54,2,Credit Card,No
+CUST0838,49,Male,Basic,410,30,10,56,7,UPI,Yes
+CUST0839,36,Male,Premium,582,17,29,94,6,UPI,No
+CUST0840,38,Male,Standard,540,20,21,59,5,Credit Card,No
+CUST0841,22,Male,Basic,1042,52,28,72,9,UPI,No
+CUST0842,35,Female,Standard,1260,55,3,51,9,Debit Card,No
+CUST0843,45,Female,Standard,618,16,21,20,10,Debit Card,No
+CUST0844,59,Female,Basic,949,46,19,96,3,Credit Card,No
+CUST0845,39,Male,Standard,1391,43,19,86,8,Debit Card,No
+CUST0846,38,Female,Standard,504,7,14,59,0,Debit Card,No
+CUST0847,23,Female,Basic,900,16,3,71,10,Net Banking,Yes
+CUST0848,18,Male,Premium,1067,45,8,9,1,Credit Card,No
+CUST0849,22,Male,Premium,735,59,6,1,3,UPI,No
+CUST0850,58,Female,Standard,1334,47,18,29,2,Credit Card,No
+CUST0851,29,Female,Standard,404,56,18,63,0,Debit Card,No
+CUST0852,43,Female,Standard,1407,48,5,72,4,Net Banking,No
+CUST0853,63,Female,Standard,694,27,5,56,6,Credit Card,No
+CUST0854,51,Male,Standard,1269,53,19,68,1,Credit Card,No
+CUST0855,31,Female,Basic,702,23,14,35,4,Debit Card,No
+CUST0856,43,Female,Standard,1244,24,14,3,5,Debit Card,No
+CUST0857,62,Male,Premium,411,9,24,7,10,Credit Card,No
+CUST0858,44,Female,Standard,508,35,19,27,6,Debit Card,No
+CUST0859,26,Male,Basic,859,51,8,1,0,Debit Card,No
+CUST0860,43,Male,Premium,951,20,3,91,6,Debit Card,Yes
+CUST0861,64,Male,Basic,470,37,17,80,3,Debit Card,No
+CUST0862,39,Female,Basic,1136,42,17,71,7,Debit Card,No
+CUST0863,64,Female,Basic,1424,17,4,44,3,Net Banking,No
+CUST0864,47,Male,Basic,230,47,19,87,5,Debit Card,Yes
+CUST0865,60,Female,Premium,641,31,22,41,8,UPI,Yes
+CUST0866,34,Female,Standard,360,55,29,75,4,Credit Card,No
+CUST0867,43,Male,Basic,965,57,10,42,3,Net Banking,No
+CUST0868,53,Male,Premium,452,8,4,33,7,Net Banking,No
+CUST0869,18,Female,Premium,719,15,21,50,8,Debit Card,No
+CUST0870,25,Male,Premium,1175,31,25,63,3,Credit Card,No
+CUST0871,52,Female,Basic,208,53,3,100,2,UPI,No
+CUST0872,32,Female,Standard,924,30,28,37,7,Debit Card,No
+CUST0873,64,Female,Premium,703,46,11,59,4,Credit Card,No
+CUST0874,39,Female,Premium,983,20,1,81,1,Debit Card,No
+CUST0875,31,Male,Basic,634,60,12,99,9,Debit Card,No
+CUST0876,43,Male,Basic,1333,39,9,48,8,Debit Card,Yes
+CUST0877,45,Male,Standard,351,53,8,5,2,Debit Card,No
+CUST0878,40,Male,Premium,1115,55,9,48,1,Debit Card,No
+CUST0879,31,Female,Standard,1067,12,30,96,0,Debit Card,No
+CUST0880,41,Female,Standard,1324,49,6,3,7,Debit Card,No
+CUST0881,19,Male,Basic,951,17,3,47,10,UPI,Yes
+CUST0882,62,Female,Standard,1413,42,18,62,2,Net Banking,No
+CUST0883,43,Female,Premium,761,30,9,99,6,UPI,No
+CUST0884,31,Female,Basic,1303,29,29,14,0,Debit Card,No
+CUST0885,24,Male,Premium,687,19,30,63,0,Debit Card,No
+CUST0886,20,Male,Premium,1093,46,2,61,8,UPI,Yes
+CUST0887,64,Male,Basic,1310,11,24,31,7,UPI,No
+CUST0888,40,Female,Standard,1416,34,20,95,2,Net Banking,No
+CUST0889,63,Male,Basic,302,50,28,17,5,UPI,No
+CUST0890,60,Male,Premium,1318,7,30,24,10,Net Banking,No
+CUST0891,64,Male,Standard,1420,44,18,23,2,Debit Card,No
+CUST0892,62,Male,Standard,1223,58,30,82,3,Credit Card,No
+CUST0893,35,Male,Premium,1205,34,20,50,0,Credit Card,No
+CUST0894,55,Male,Basic,605,59,1,78,4,Credit Card,No
+CUST0895,52,Female,Premium,365,20,26,79,0,Credit Card,No
+CUST0896,32,Female,Standard,707,50,19,79,0,Debit Card,No
+CUST0897,42,Male,Basic,511,38,9,70,9,Credit Card,No
+CUST0898,54,Male,Standard,961,24,1,27,10,UPI,Yes
+CUST0899,45,Female,Premium,879,10,1,15,10,UPI,No
+CUST0900,27,Female,Basic,675,32,27,50,6,Credit Card,No
+CUST0901,56,Male,Premium,271,52,23,36,5,UPI,No
+CUST0902,34,Male,Premium,1363,15,16,8,1,Net Banking,No
+CUST0903,56,Male,Basic,780,37,15,79,10,Debit Card,Yes
+CUST0904,39,Male,Premium,460,20,15,3,1,Credit Card,Yes
+CUST0905,43,Female,Basic,443,3,13,62,10,Credit Card,No
+CUST0906,61,Male,Basic,759,37,6,47,6,Debit Card,No
+CUST0907,42,Male,Basic,1298,57,20,77,0,UPI,No
+CUST0908,34,Male,Premium,373,40,30,98,1,Debit Card,No
+CUST0909,30,Male,Standard,307,8,10,88,7,Debit Card,No
+CUST0910,37,Female,Basic,381,40,23,96,5,UPI,No
+CUST0911,42,Female,Standard,390,44,0,61,1,Debit Card,Yes
+CUST0912,21,Female,Standard,263,56,10,32,6,UPI,No
+CUST0913,27,Male,Basic,1161,23,22,94,3,UPI,No
+CUST0914,20,Male,Premium,1322,40,20,13,1,Debit Card,No
+CUST0915,58,Female,Premium,1062,11,3,1,5,Net Banking,No
+CUST0916,62,Male,Standard,1350,46,6,34,10,UPI,Yes
+CUST0917,35,Male,Premium,567,8,25,62,8,Debit Card,No
+CUST0918,64,Female,Standard,1049,29,14,79,10,UPI,No
+CUST0919,53,Female,Premium,241,30,17,78,8,Net Banking,No
+CUST0920,64,Female,Standard,686,56,11,93,7,Net Banking,No
+CUST0921,39,Female,Standard,276,60,30,98,2,Credit Card,No
+CUST0922,51,Male,Basic,1024,10,16,82,2,UPI,No
+CUST0923,64,Male,Premium,1492,39,0,71,1,UPI,No
+CUST0924,25,Female,Standard,872,28,10,93,4,Debit Card,No
+CUST0925,57,Male,Basic,899,49,27,31,3,UPI,No
+CUST0926,61,Female,Basic,957,36,0,64,6,Credit Card,Yes
+CUST0927,36,Female,Standard,926,13,14,25,3,Net Banking,No
+CUST0928,59,Male,Standard,1123,32,27,38,8,Net Banking,No
+CUST0929,58,Female,Standard,1100,36,20,14,1,Credit Card,No
+CUST0930,54,Male,Premium,1087,37,9,8,10,UPI,No
+CUST0931,23,Male,Basic,1191,26,6,91,5,UPI,No
+CUST0932,43,Male,Standard,1390,22,1,54,6,Credit Card,No
+CUST0933,51,Male,Basic,537,4,9,2,3,Debit Card,Yes
+CUST0934,62,Female,Premium,391,31,23,81,5,Net Banking,No
+CUST0935,23,Male,Premium,481,18,3,78,6,Credit Card,No
+CUST0936,54,Female,Standard,588,38,11,89,3,Credit Card,No
+CUST0937,50,Female,Standard,1198,24,18,56,7,UPI,No
+CUST0938,39,Female,Basic,723,56,25,94,8,Net Banking,No
+CUST0939,38,Female,Standard,1462,23,10,93,0,UPI,No
+CUST0940,23,Male,Premium,857,22,7,84,6,Credit Card,No
+CUST0941,23,Male,Standard,914,2,17,85,8,Debit Card,No
+CUST0942,21,Female,Basic,1089,31,10,61,9,Net Banking,No
+CUST0943,47,Female,Standard,1311,55,10,22,4,Credit Card,No
+CUST0944,28,Male,Premium,1317,11,12,35,1,Credit Card,No
+CUST0945,47,Female,Basic,650,28,2,16,9,Debit Card,No
+CUST0946,48,Male,Basic,626,46,11,50,5,Credit Card,No
+CUST0947,41,Female,Standard,1373,32,2,43,6,Credit Card,No
+CUST0948,26,Male,Premium,1244,5,9,17,1,Net Banking,No
+CUST0949,20,Female,Basic,1081,38,26,80,1,Net Banking,No
+CUST0950,48,Female,Basic,511,10,16,58,9,Net Banking,Yes
+CUST0951,57,Male,Basic,1038,40,21,2,9,UPI,No
+CUST0952,54,Female,Basic,717,46,1,4,0,Debit Card,No
+CUST0953,53,Female,Standard,1428,24,16,85,3,Net Banking,Yes
+CUST0954,41,Male,Standard,573,35,15,39,6,UPI,No
+CUST0955,48,Female,Standard,649,44,1,98,8,UPI,No
+CUST0956,23,Male,Standard,1213,48,27,94,2,Debit Card,No
+CUST0957,19,Male,Basic,793,60,21,6,10,Debit Card,No
+CUST0958,37,Female,Premium,1401,23,29,81,6,Credit Card,No
+CUST0959,45,Female,Standard,1432,17,19,89,6,UPI,No
+CUST0960,28,Female,Premium,698,1,5,69,6,Net Banking,No
+CUST0961,21,Female,Standard,662,55,27,69,1,Debit Card,No
+CUST0962,32,Female,Basic,1346,31,24,20,5,UPI,No
+CUST0963,23,Female,Standard,311,31,28,64,1,Net Banking,No
+CUST0964,47,Female,Basic,1234,42,9,16,5,UPI,No
+CUST0965,55,Male,Standard,1348,57,27,51,9,Debit Card,No
+CUST0966,19,Female,Basic,529,55,9,37,2,Credit Card,No
+CUST0967,32,Male,Basic,338,42,7,73,1,UPI,No
+CUST0968,28,Female,Premium,1100,53,0,69,5,Net Banking,No
+CUST0969,25,Female,Basic,1319,56,12,42,1,Debit Card,No
+CUST0970,43,Male,Premium,715,34,23,57,4,Credit Card,No
+CUST0971,62,Female,Basic,767,9,8,66,1,Net Banking,No
+CUST0972,61,Female,Standard,1044,22,21,9,2,Net Banking,No
+CUST0973,22,Male,Standard,1291,13,9,100,2,Net Banking,No
+CUST0974,23,Female,Standard,316,25,14,86,5,UPI,No
+CUST0975,43,Female,Basic,1086,48,4,64,5,Debit Card,No
+CUST0976,21,Female,Basic,1281,18,21,86,9,Net Banking,Yes
+CUST0977,36,Male,Basic,1255,51,15,22,2,UPI,No
+CUST0978,37,Female,Basic,248,12,12,34,2,Debit Card,No
+CUST0979,50,Female,Standard,217,40,21,55,0,Debit Card,No
+CUST0980,37,Female,Premium,924,17,24,29,6,UPI,No
+CUST0981,29,Female,Premium,395,15,19,38,7,UPI,No
+CUST0982,64,Male,Premium,757,42,17,97,1,Net Banking,No
+CUST0983,18,Male,Premium,650,15,10,18,3,Debit Card,No
+CUST0984,43,Female,Standard,487,15,26,71,9,Credit Card,No
+CUST0985,31,Female,Basic,1363,55,8,65,6,UPI,No
+CUST0986,55,Male,Premium,1306,39,15,97,7,Debit Card,No
+CUST0987,54,Male,Standard,589,13,1,1,0,Debit Card,No
+CUST0988,28,Female,Standard,413,17,25,88,3,Net Banking,No
+CUST0989,53,Male,Basic,413,32,24,4,5,Credit Card,No
+CUST0990,30,Female,Standard,326,9,1,4,2,Net Banking,Yes
+CUST0991,60,Male,Standard,958,40,11,82,4,Credit Card,No
+CUST0992,20,Male,Premium,602,20,7,27,9,Credit Card,Yes
+CUST0993,50,Male,Standard,1251,26,8,43,8,UPI,No
+CUST0994,23,Male,Basic,536,27,11,59,10,Debit Card,No
+CUST0995,27,Female,Premium,1029,21,25,32,2,Debit Card,No
+CUST0996,22,Male,Basic,912,18,8,33,4,Debit Card,No
+CUST0997,40,Male,Standard,559,13,9,28,7,Credit Card,No
+CUST0998,27,Female,Basic,767,16,24,55,5,Debit Card,No
+CUST0999,61,Male,Standard,416,9,1,100,3,UPI,No
+CUST1000,19,Male,Premium,400,12,15,60,7,Credit Card,No
